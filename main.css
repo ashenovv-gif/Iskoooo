@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  font-size: 35px;
+}
+
+body {
+  background: black;
+  color: white;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+.header h1 {
+  font-size: 80px;
+  margin-bottom: 20px;
+}
+
+.profile {
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.profile img {
+  width: 300px;
+  height: auto;
+}
+
+.text {
+  max-width: 600px;
+}
+
+.hello {
+  color: red;
+  margin-bottom: 10px;
+}
+
+.work {
+  margin-top: 60px;
+}
+
+.work h2 {
+  color: red;
+  margin-bottom: 20px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  width: 100%;
+}
+
+.card img {
+  width: 100%;
+  height: 700px;
+  object-fit: cover;
+}
+
+/* INFO */
+.info {
+  margin-top: 60px;
+}
+
+.info h2 {
+  font-size: 50px;
+}
+
+/* CONTACT */
+.contact {
+  margin-top: 60px;
+}
+
+.contact h2 {
+  color: red;
+}
+
+.contact-box {
+  background: #ff3c00;
+  padding: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.contact-box img {
+  width: 120px;
+}
+
+/* 📱 МОБИЛКА */
+@media (max-width: 768px) {
+
+  /* колонка вниз */
+  .profile {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .cards {
+    flex-direction: column;
+  }
+
+  .contact-box {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  /* размеры под телефон */
+  .header h1 {
+    font-size: 36px;
+  }
+
+  .profile img {
+    width: 200px;
+  }
+
+  .card img {
+    height: 200px;
+  }
+
+  .info h2 {
+    font-size: 30px;
+  }
+
+}
